@@ -294,28 +294,3 @@ This capstone project demonstrates:
 **Author**: Shiong Tan
 **Contact**: shiongtan@gmail.com
 **Date**: November 2025
-
----
-
-## ❓ Frequently Asked Questions
-
-**Q: Why use 1D optimization rather than higher-dimensional problems?**
-
-A: One-dimensional optimization enables complete visualization and analytical treatment of convergence behavior. The fundamental insights regarding step size sensitivity, stochastic gradient trade-offs, and non-smooth optimization transfer directly to high-dimensional settings encountered in neural network training.
-
-**Q: How does this implementation compare to scipy.optimize?**
-
-A: This implementation prioritizes educational transparency and explicit subgradient handling. For production applications, scipy.optimize.minimize() is recommended. However, scipy's treatment of non-differentiable points is implicit, whereas this implementation explicitly demonstrates subgradient methods.
-
-**Q: Usage and Attribution**
-
-A: This code is released under the MIT License, permitting unrestricted use. Academic work utilizing this repository should include appropriate citation.
-
-**Q: Troubleshooting Colab Execution**
-
-A: Ensure the following:
-1. GitHub repository URL is correctly specified in the setup cell
-2. Cells are executed sequentially
-3. Repository contains requirements.txt with correct dependencies
-
----
