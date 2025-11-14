@@ -1,6 +1,6 @@
 # Gradient Descent Capstone: From Calculus to Algorithms
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/gradient-descent-capstone/blob/main/gradient_descent_capstone.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shiong-tan/gradient-descent-capstone/blob/main/gradient_descent_capstone.ipynb)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -46,7 +46,7 @@ Click the "Open in Colab" badge above. The notebook will automatically:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/gradient-descent-capstone.git
+git clone https://github.com/shiong-tan/gradient-descent-capstone.git
 cd gradient-descent-capstone
 
 # Create and activate virtual environment
