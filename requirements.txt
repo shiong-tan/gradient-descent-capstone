@@ -1,0 +1,13 @@
+# Gradient Descent Capstone - Python Dependencies
+#
+# Install with: pip install -r requirements.txt
+# For development: pip install -r requirements.txt
+
+# Core dependencies
+numpy>=2.0.0,<3.0.0
+matplotlib>=3.10.0,<4.0.0
+pandas>=2.0.0,<3.0.0
+
+# Jupyter support (optional, for running notebooks)
+jupyter>=1.0.0
+ipykernel>=6.0.0
