@@ -17,7 +17,7 @@ f(x) = |g(x)| + \frac{1}{2}x, \quad g(x) = \frac{1}{2}x^2(x - 3)
 $$
 
 **Key Features:**
-- **Global minimum**: $x^* \approx -0.1547$, $f(x^*) \approx -0.04$
+- **Global minimum**: $x^\ast \approx -0.1547$, $f(x^\ast) \approx -0.04$
 - **Non-smooth point (kink)**: At $x = 3$ (similar to ReLU activations)
 - **Subgradient discontinuity**: Jump from $-4$ to $5$ at the kink
 
@@ -195,13 +195,13 @@ visualization.generate_all_figures(output_dir="figures")
 For strongly convex $f$ with parameter $\mu$ and $L$-Lipschitz gradient:
 
 $$
-|x_{k+1} - x^*| \leq (1 - \eta\mu)|x_k - x^*|
+|x_{k+1} - x^\ast| \leq (1 - \eta\mu)|x_k - x^\ast|
 $$
 
 **Key parameters:**
-- Strong convexity: $\mu \approx 3.464$ (at $x^*$)
+- Strong convexity: $\mu \approx 3.464$ (at $x^\ast$)
 - Lipschitz constant: $L \approx 6.0$ (over operating range)
-- Optimal step size: $\eta^* = 2/(\mu + L) \approx 0.21$
+- Optimal step size: $\eta^\ast = 2/(\mu + L) \approx 0.21$
 - Stability bound: $\eta < 2/L \approx 0.33$
 
 ### Subgradient Calculus
